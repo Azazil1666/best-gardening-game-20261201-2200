@@ -1,0 +1,11 @@
+{
+  "name": "kebun-senja",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kebun Senja (Dusk Garden): a twelve-day gardening game in vanilla canvas, built for make.fun best-gardening-game-20261201-2200.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "build": "node main.ts"
+  }
+}
